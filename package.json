@@ -1,0 +1,1 @@
+{"description":"make.fun entry: the funniest one-line apology a smart speaker gives after mishearing its owner.","license":"MIT","main":"main.ts","name":"sorry-heard-that-wrong-1858c729","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
